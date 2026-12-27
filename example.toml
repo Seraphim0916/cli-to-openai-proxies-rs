@@ -1,0 +1,20 @@
+concurrency = 2
+queue = 4
+dedup_ms = 2000
+timeout_ms = 120000
+
+[profiles.claude]
+program = "claude"
+args = ["-p"]
+
+[profiles.codex]
+program = "codex"
+args = ["exec", "-"]
+
+[profiles.gemini]
+program = "gemini"
+args = ["-p", "{prompt}"]
+
+[profiles.agy]
+program = "agy"
+args = ["--print", "{prompt}"]
